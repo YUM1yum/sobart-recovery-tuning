@@ -1,0 +1,98 @@
+[
+  {
+    "method": "Base",
+    "path": "outputs/eval/base_test_scored_v2.jsonl",
+    "metrics": {
+      "n": 1042,
+      "primitive_acc": 0.06429942418426103,
+      "relaxed_acc": 0.21305182341650672,
+      "solvability_acc": 0.11900191938579655,
+      "boundary_n": 537,
+      "boundary_strict_acc": 0.0,
+      "boundary_relaxed_acc": 0.0,
+      "easy_n": 221,
+      "easy_relaxed_acc": 1.0,
+      "unrecoverable_n": 284,
+      "abstain_acc": 0.0035211267605633804,
+      "false_abstain_rate": 0.00395778364116095,
+      "unknown_rate": 0.21305182341650672,
+      "clarify_acc": 0.07368421052631578,
+      "adapt_strict_acc": 0.13732394366197184,
+      "adapt_relaxed_acc": 0.6408450704225352,
+      "retry_strict_acc": 0.045774647887323945,
+      "retry_relaxed_acc": 0.0880281690140845
+    }
+  },
+  {
+    "method": "CleanPlus500",
+    "path": "outputs/eval/clean_plus_500_test_scored.jsonl",
+    "metrics": {
+      "n": 1042,
+      "primitive_acc": 0.0,
+      "relaxed_acc": 0.272552783109405,
+      "solvability_acc": 0.0,
+      "boundary_n": 537,
+      "boundary_strict_acc": 0.0,
+      "boundary_relaxed_acc": 0.18994413407821228,
+      "easy_n": 221,
+      "easy_relaxed_acc": 0.8235294117647058,
+      "unrecoverable_n": 284,
+      "abstain_acc": 0.0,
+      "false_abstain_rate": 0.0,
+      "unknown_rate": 0.0,
+      "clarify_acc": 0.0,
+      "adapt_strict_acc": 0.0,
+      "adapt_relaxed_acc": 1.0,
+      "retry_strict_acc": 0.0,
+      "retry_relaxed_acc": 0.0
+    }
+  },
+  {
+    "method": "RandomNoise500",
+    "path": "outputs/eval/random_noise_500_test_scored.jsonl",
+    "metrics": {
+      "n": 1042,
+      "primitive_acc": 0.24472168905950095,
+      "relaxed_acc": 0.34069097888675626,
+      "solvability_acc": 0.8195777351247601,
+      "boundary_n": 537,
+      "boundary_strict_acc": 0.441340782122905,
+      "boundary_relaxed_acc": 0.5102420856610801,
+      "easy_n": 221,
+      "easy_relaxed_acc": 0.36199095022624433,
+      "unrecoverable_n": 284,
+      "abstain_acc": 0.0035211267605633804,
+      "false_abstain_rate": 0.0013192612137203166,
+      "unknown_rate": 0.04030710172744722,
+      "clarify_acc": 0.29473684210526313,
+      "adapt_strict_acc": 0.0035211267605633804,
+      "adapt_relaxed_acc": 0.34507042253521125,
+      "retry_strict_acc": 0.6936619718309859,
+      "retry_relaxed_acc": 0.704225352112676
+    }
+  },
+  {
+    "method": "SoBaRTBoundary500",
+    "path": "outputs/eval/sobart_boundary_500_test_scored.jsonl",
+    "metrics": {
+      "n": 1042,
+      "primitive_acc": 0.2965451055662188,
+      "relaxed_acc": 0.3838771593090211,
+      "solvability_acc": 0.8397312859884837,
+      "boundary_n": 537,
+      "boundary_strict_acc": 0.49906890130353815,
+      "boundary_relaxed_acc": 0.5716945996275605,
+      "easy_n": 221,
+      "easy_relaxed_acc": 0.4117647058823529,
+      "unrecoverable_n": 284,
+      "abstain_acc": 0.007042253521126761,
+      "false_abstain_rate": 0.0,
+      "unknown_rate": 0.036468330134357005,
+      "clarify_acc": 0.30526315789473685,
+      "adapt_strict_acc": 0.10211267605633803,
+      "adapt_relaxed_acc": 0.4084507042253521,
+      "retry_strict_acc": 0.7746478873239436,
+      "retry_relaxed_acc": 0.7887323943661971
+    }
+  }
+]

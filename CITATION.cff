@@ -1,0 +1,10 @@
+﻿cff-version: 1.2.0
+title: "SoBaRT: Solvability-Boundary Recovery Tuning for Tool-Using LLM Agents"
+message: "If you use this repository, please cite this work."
+type: software
+authors:
+  - family-names: "Anonymous"
+    given-names: "Anonymous"
+version: 0.1.0
+date-released: 2026-06-05
+repository-code: "https://github.com/USERNAME/sobart-recovery-tuning"

@@ -1,0 +1,68 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+*.env
+*.token
+*.key
+*.pem
+.netrc
+
+# Cache
+.cache/
+hf_cache/
+torch_cache/
+**/.cache/
+wandb/
+
+# External repos
+external/gorilla/
+
+# Raw and generated data
+data/raw/
+data/clean/
+data/clean_gold/
+data/noisy_pilot/
+data/train_sets/*.jsonl
+data/processed/
+data/candidates/
+data/selected/
+data/eval/
+
+# Large outputs
+outputs/lora/
+outputs/base_rollouts/
+outputs/eval/*_preds.jsonl
+outputs/eval/*_scored.jsonl
+outputs/**/*.safetensors
+outputs/**/*.bin
+outputs/**/*.pt
+outputs/**/*.pth
+
+# Logs
+logs/
+*.log
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
